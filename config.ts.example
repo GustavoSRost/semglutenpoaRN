@@ -1,0 +1,6 @@
+// config.ts.example — copy to config.ts and fill in your values
+
+export const SUPABASE_URL = 'https://xxxx.supabase.co';
+export const SUPABASE_ANON_KEY = 'your-anon-key-here';
+
+export const GOOGLE_PLACES_CACHE_FUNCTION_NAME = 'google-places-cache';
